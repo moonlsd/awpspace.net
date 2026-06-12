@@ -1,0 +1,503 @@
+/* ==========================================================================
+   Blog Section Styles - AwpSpace
+   Extends the existing design system (style.css) with blog-specific components
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Blog Header Section
+   -------------------------------------------------------------------------- */
+#blog-header {
+    padding: 60px 0;
+    text-align: center;
+}
+
+#blog-header .section-title h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 20px;
+    color: #222222;
+}
+
+#blog-header .section-title hr {
+    width: 50px;
+    border-color: #c59a6d;
+}
+
+#blog-header p {
+    font-family: 'Lato', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 26px;
+    color: #222222;
+    margin-top: 15px;
+}
+
+/* --------------------------------------------------------------------------
+   Category Filter Bar
+   -------------------------------------------------------------------------- */
+#blog-filters {
+    padding: 20px 0 40px;
+    text-align: center;
+}
+
+.blog-category-filter {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: inline-block;
+}
+
+.blog-category-filter li {
+    display: inline-block;
+    margin: 0 10px 10px;
+}
+
+.blog-category-filter li a {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #222222;
+    padding: 7px 15px;
+    border: 1px solid #c3c3c3;
+    border-radius: 2px;
+    transition: all 0.3s;
+    display: inline-block;
+}
+
+.blog-category-filter li a:hover,
+.blog-category-filter li a:focus,
+.blog-category-filter li a.active {
+    background: #c59a6d;
+    border-color: #c59a6d;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* --------------------------------------------------------------------------
+   Post Card Component
+   -------------------------------------------------------------------------- */
+#blog-posts {
+    padding: 0 0 60px;
+}
+
+.blog-post-card {
+    margin-bottom: 30px;
+}
+
+.post-card {
+    background: #ffffff;
+    border: 1px solid #e8e8e8;
+    transition: all 0.3s;
+    overflow: hidden;
+}
+
+.post-card:hover {
+    border-color: #c59a6d;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transform: translateY(-3px);
+}
+
+/* Post Card - Image Container */
+.post-card-image {
+    overflow: hidden;
+    position: relative;
+    height: 200px;
+    background-color: #1e2429;
+}
+
+.post-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.post-card:hover .post-card-image img {
+    transform: scale(1.05);
+}
+
+/* Post Card - Content Area */
+.post-card-content {
+    padding: 20px;
+}
+
+.post-card-content .post-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 16px;
+    margin: 10px 0;
+    line-height: 1.4;
+}
+
+.post-card-content .post-title a {
+    color: #222222;
+    transition: color 0.3s;
+}
+
+.post-card-content .post-title a:hover,
+.post-card-content .post-title a:focus {
+    color: #c59a6d;
+    text-decoration: none;
+}
+
+.post-card-content .post-date {
+    font-family: 'Lato', sans-serif;
+    font-size: 12px;
+    color: #999999;
+    margin-bottom: 10px;
+}
+
+.post-card-content .post-excerpt {
+    font-family: 'Lato', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 26px;
+    color: #222222;
+    margin-bottom: 15px;
+}
+
+.post-card-content .read-more {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #c59a6d;
+    font-weight: 700;
+    transition: color 0.3s;
+}
+
+.post-card-content .read-more:hover,
+.post-card-content .read-more:focus {
+    color: #222222;
+    text-decoration: none;
+}
+
+/* --------------------------------------------------------------------------
+   Category Badge Styling
+   -------------------------------------------------------------------------- */
+.post-category-badge {
+    display: inline-block;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    background: #c59a6d;
+    color: #ffffff;
+    padding: 4px 10px;
+    border-radius: 2px;
+}
+
+/* --------------------------------------------------------------------------
+   Blog Post Header (single post page)
+   -------------------------------------------------------------------------- */
+#blog-post-header {
+    padding: 30px 0 20px;
+    background: #ffffff;
+}
+
+/* "Back to Blog" Link */
+.blog-back-link {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #222222;
+    transition: color 0.3s;
+}
+
+.blog-back-link:hover,
+.blog-back-link:focus {
+    color: #c59a6d;
+    text-decoration: none;
+}
+
+.blog-back-link .fa {
+    margin-right: 5px;
+}
+
+/* --------------------------------------------------------------------------
+   Blog Article Typography
+   -------------------------------------------------------------------------- */
+#blog-post-content {
+    padding: 40px 0 60px;
+}
+
+.blog-article {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.blog-post-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 32px;
+    color: #222222;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    text-transform: none;
+}
+
+.blog-post-meta {
+    font-family: 'Lato', sans-serif;
+    font-size: 13px;
+    color: #999999;
+    margin-bottom: 25px;
+}
+
+.blog-post-meta .post-author,
+.blog-post-meta .post-date {
+    margin-right: 20px;
+}
+
+.blog-post-meta .fa {
+    color: #c59a6d;
+    margin-right: 5px;
+}
+
+.blog-featured-image {
+    margin-bottom: 30px;
+}
+
+.blog-featured-image img {
+    width: 100%;
+    height: auto;
+}
+
+/* Blog Post Body Typography */
+.blog-post-body {
+    font-family: 'Lato', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 26px;
+    color: #222222;
+}
+
+.blog-post-body h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    text-transform: uppercase;
+    color: #222222;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+.blog-post-body h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    text-transform: uppercase;
+    color: #222222;
+    margin-top: 25px;
+    margin-bottom: 12px;
+    font-style: normal;
+}
+
+.blog-post-body h4 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    text-transform: uppercase;
+    color: #222222;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.blog-post-body p {
+    font-family: 'Lato', sans-serif;
+    font-size: 14px;
+    line-height: 26px;
+    color: #222222;
+    margin-bottom: 15px;
+}
+
+.blog-post-body ul,
+.blog-post-body ol {
+    font-family: 'Lato', sans-serif;
+    font-size: 14px;
+    line-height: 26px;
+    color: #222222;
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+.blog-post-body ul li,
+.blog-post-body ol li {
+    margin-bottom: 5px;
+}
+
+.blog-post-body a {
+    color: #c59a6d;
+    transition: color 0.3s;
+}
+
+.blog-post-body a:hover,
+.blog-post-body a:focus {
+    color: #222222;
+    text-decoration: none;
+}
+
+/* Code Blocks */
+.blog-post-body code {
+    font-size: 13px;
+    background: #1e2429;
+    color: #ffffff;
+    padding: 2px 7px;
+    border-radius: 2px;
+}
+
+.blog-post-body pre {
+    background: #1e2429;
+    color: #ffffff;
+    padding: 7px 12px;
+    border: none;
+    border-radius: 2px;
+    overflow-x: auto;
+    margin-bottom: 20px;
+}
+
+.blog-post-body pre code {
+    background: transparent;
+    padding: 0;
+    font-size: 13px;
+    color: #ffffff;
+}
+
+/* Blog Post Body Images */
+.blog-post-body img {
+    max-width: 100%;
+    height: auto;
+    margin: 15px 0;
+}
+
+/* --------------------------------------------------------------------------
+   Previous/Next Navigation Links
+   -------------------------------------------------------------------------- */
+#blog-post-nav {
+    padding: 30px 0 60px;
+    border-top: 1px solid #e8e8e8;
+}
+
+.post-nav-links {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.post-nav-prev,
+.post-nav-next {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #222222;
+    transition: color 0.3s;
+}
+
+.post-nav-prev:hover,
+.post-nav-prev:focus,
+.post-nav-next:hover,
+.post-nav-next:focus {
+    color: #c59a6d;
+    text-decoration: none;
+}
+
+.post-nav-prev .fa {
+    margin-right: 5px;
+}
+
+.post-nav-next .fa {
+    margin-left: 5px;
+}
+
+/* --------------------------------------------------------------------------
+   No Posts Message (shown by JS when category has no posts)
+   -------------------------------------------------------------------------- */
+.no-posts-message {
+    display: none;
+    text-align: center;
+    padding: 40px 0;
+    font-family: 'Lato', sans-serif;
+    font-size: 14px;
+    color: #999999;
+}
+
+/* --------------------------------------------------------------------------
+   Responsive Adjustments
+   -------------------------------------------------------------------------- */
+
+/* Tablet and below (below 992px) - 2 columns handled by col-sm-6 */
+@media (max-width: 991px) {
+    .blog-post-title {
+        font-size: 26px;
+    }
+}
+
+/* Mobile (below 768px) - 1 column, full-width images */
+@media (max-width: 767px) {
+    #blog-header {
+        padding: 40px 0;
+    }
+
+    #blog-filters {
+        padding: 15px 0 30px;
+    }
+
+    .blog-category-filter li {
+        margin: 0 5px 8px;
+    }
+
+    .blog-category-filter li a {
+        font-size: 11px;
+        padding: 5px 10px;
+    }
+
+    .blog-article {
+        max-width: 100%;
+    }
+
+    .blog-post-title {
+        font-size: 22px;
+    }
+
+    .blog-featured-image img {
+        width: 100%;
+        height: auto;
+    }
+
+    .blog-post-body img {
+        width: 100%;
+        height: auto;
+    }
+
+    .post-nav-links {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    #blog-post-content {
+        padding: 20px 0 40px;
+    }
+
+    #blog-post-nav {
+        padding: 20px 0 40px;
+    }
+}
+
+/* Small mobile (below 480px) */
+@media (max-width: 479px) {
+    .blog-category-filter li {
+        display: block;
+        margin: 0 0 8px;
+    }
+
+    .blog-category-filter li a {
+        display: block;
+    }
+
+    .post-card-image {
+        height: 160px;
+    }
+}

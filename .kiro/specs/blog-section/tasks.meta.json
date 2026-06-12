@@ -1,0 +1,242 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Create `css/blog.css` with blog-specific styles": [
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781237802266
+      },
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781237808295
+      },
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781238016426
+      }
+    ],
+    "2.1 Create `blog.html` with page structure, navigation, header, post grid, and footer": [
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781237802269
+      },
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781238021496
+      },
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781238130132
+      }
+    ],
+    "3.1 Create `js/blog.js` with jQuery-based category filtering logic": [
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781237802272
+      },
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781238022353
+      },
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781238130883
+      }
+    ],
+    "4. Checkpoint - Verify listing page and filtering": [
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781237802274
+      },
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781238148989
+      },
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781238151787
+      }
+    ],
+    "5.1 Create `blog/` directory and a sample blog post page (`blog/sample-post.html`)": [
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781237802276
+      },
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781238183803
+      },
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781238316354
+      }
+    ],
+    "5.2 Create two additional sample blog posts in `blog/` directory": [
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781237802278
+      },
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781238322317
+      },
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781238525678
+      }
+    ],
+    "6.1 Update navigation menu on `index.html`, `contact.html`, and `policy.html`": [
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781237802280
+      },
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781238531383
+      },
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781238591946
+      }
+    ],
+    "7.1 Create `img/blog/` directory with placeholder featured images": [
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781237802287
+      },
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781237809034
+      },
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781238017191
+      }
+    ],
+    "8. Final checkpoint - Verify complete integration": [
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781237802289
+      },
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781238594884
+      },
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781238746566
+      }
+    ],
+    "1. Create blog stylesheet and establish visual foundation": [
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781238016434
+      }
+    ],
+    "7. Create blog images directory and placeholder assets": [
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781238017199
+      }
+    ],
+    "2. Create blog listing page": [
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781238130134
+      }
+    ],
+    "3. Implement category filtering JavaScript": [
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781238130886
+      }
+    ],
+    "2.2 Write property test for responsive grid column classes": [
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781238166182
+      }
+    ],
+    "2.3 Write property test for post card excerpt length constraint": [
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781238166805
+      }
+    ],
+    "3.2 Write property test for category filter showing only matching posts": [
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781238167509
+      }
+    ],
+    "3.3 Write property test for \"All\" filter showing every post": [
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781238168241
+      }
+    ],
+    "5.4 Write property test for Open Graph meta tag completeness": [
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781238176855
+      }
+    ],
+    "5.3 Write property test for post page title format": [
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781238176858
+      }
+    ],
+    "5. Create blog post page template and sample posts": [
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781238525681
+      }
+    ],
+    "6. Integrate blog navigation into existing site pages": [
+      {
+        "executionId": "c6650d7c-20f9-464f-9e88-6419426525a7",
+        "chatSessionId": "b896e0cf-7972-4720-aeb6-4cc43ffaa2e4",
+        "timestamp": 1781238591948
+      }
+    ]
+  }
+}

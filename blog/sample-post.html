@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Basic Page Needs
+    ================================================== -->
+    <meta charset="utf-8">
+    <!--[if IE]><meta http-equiv="x-ua-compatible" content="IE=9" /><![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Building Modern Web Apps with Angular | AwpSpace Blog</title>
+    <meta name="description" content="Learn how to build scalable, modern web applications using Angular framework with best practices and component architecture.">
+    <meta name="keywords" content="angular,web development,frontend,component architecture,typescript,awpspace">
+    <meta name="author" content="Diep Nguyen">
+
+    <!-- Open Graph Meta Tags
+    ================================================== -->
+    <meta property="og:title" content="Building Modern Web Apps with Angular">
+    <meta property="og:description" content="Learn how to build scalable, modern web applications using Angular framework with best practices and component architecture.">
+    <meta property="og:image" content="https://awpspace.net/img/blog/sample-post.svg">
+    <meta property="og:url" content="https://awpspace.net/blog/sample-post.html">
+
+    <!-- Favicons
+    ================================================== -->
+    <link rel="shortcut icon" href="../favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" sizes="57x57" href="/apple-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="/apple-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="/apple-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="/apple-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="/apple-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="/apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="/apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="/apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192"  href="/android-icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
+    <meta name="theme-color" content="#ffffff">
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" type="text/css"  href="../css/bootstrap.css">
+    <link rel="stylesheet" type="text/css" href="../font-awesome-4.2.0/css/font-awesome.css">
+    <link rel="stylesheet" type="text/css" href="../css/jasny-bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="../css/animate.css">
+
+    <!-- Slider
+    ================================================== -->
+    <link href="../css/owl.carousel.css" rel="stylesheet" media="screen">
+    <link href="../css/owl.theme.css" rel="stylesheet" media="screen">
+
+    <!-- Stylesheet
+    ================================================== -->
+    <link rel="stylesheet" type="text/css"  href="../css/style.css">
+    <link rel="stylesheet" type="text/css" href="../css/responsive.css">
+
+    <!-- Blog Stylesheet
+    ================================================== -->
+    <link rel="stylesheet" type="text/css" href="../css/blog.css">
+
+    <link href='https://fonts.googleapis.com/css?family=Montserrat:400,700' rel='stylesheet' type='text/css'>
+
+    <script type="text/javascript" src="../js/modernizr.custom.js"></script>
+
+    <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+    <![endif]-->
+  </head>
+  <body>
+
+    <!-- Off Canvas Navigation
+    ================================================== -->
+    <div class="navmenu navmenu-default navmenu-fixed-left offcanvas"> <!--- Off Canvas Side Menu -->
+        <div class="close" data-toggle="offcanvas" data-target=".navmenu">
+            <span class="fa fa-close"></span>
+        </div>
+        <div class="add-margin"></div>
+        <ul class="nav navmenu-nav"> <!--- Menu -->
+            <li><a href="../index.html" class="page-scroll">Home</a></li>
+            <li><a href="../index.html#meet-us" class="page-scroll">Overview</a></li>
+            <li><a href="../index.html#services" class="page-scroll">Services</a></li>
+            <li><a href="../index.html#works" class="page-scroll">Portfolio</a></li>
+            <li><a href="../blog.html" class="active">Blog</a></li>
+            <li><a href="../index.html#about-us" class="page-scroll">About Us</a></li>
+            <li><a href="../policy.html" class="page-scroll">Privacy Policy</a></li>
+            <li><a href="../contact.html" class="page-scroll">Contact Us</a></li>
+        </ul><!--- End Menu -->
+    </div> <!--- End Off Canvas Side Menu -->
+
+    <!-- Blog Post Header -->
+    <div id="blog-post-header">
+        <div class="container">
+            <!-- Navigation -->
+            <nav id="menu" data-toggle="offcanvas" data-target=".navmenu">
+                <span class="fa fa-bars"></span>
+            </nav>
+
+            <a href="../blog.html" class="blog-back-link">
+                <span class="fa fa-arrow-left"></span> Back to Blog
+            </a>
+        </div>
+    </div>
+
+    <!-- Blog Post Content -->
+    <div id="blog-post-content">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8 col-md-offset-2">
+                    <article class="blog-article">
+                        <span class="post-category-badge">Web Development</span>
+                        <h1 class="blog-post-title">Building Modern Web Apps with Angular</h1>
+                        <div class="blog-post-meta">
+                            <span class="post-author"><span class="fa fa-user"></span> Diep Nguyen</span>
+                            <span class="post-date"><span class="fa fa-calendar"></span> January 15, 2024</span>
+                        </div>
+                        <div class="blog-featured-image">
+                            <img src="../img/blog/sample-post.svg" class="img-responsive" alt="Building Modern Web Apps with Angular">
+                        </div>
+                        <div class="blog-post-body">
+                            <p>Angular has established itself as one of the most powerful and comprehensive frameworks for building modern web applications. Developed and maintained by Google, Angular provides developers with a complete toolkit for creating scalable, maintainable, and performant single-page applications. In this article, we will explore the core concepts and best practices that make Angular an excellent choice for enterprise-grade web development.</p>
+
+                            <h2>Why Choose Angular?</h2>
+
+                            <p>When evaluating frontend frameworks for a new project, Angular stands out for several compelling reasons. Its opinionated architecture encourages consistency across large codebases, while its comprehensive tooling streamlines the development workflow from scaffolding to deployment.</p>
+
+                            <p>Angular's dependency injection system, built-in routing, and reactive forms module mean you spend less time evaluating third-party libraries and more time building features. The framework's use of TypeScript as its primary language provides excellent type safety and IDE support, catching errors at compile time rather than runtime.</p>
+
+                            <h2>Component Architecture</h2>
+
+                            <p>At the heart of every Angular application is its component-based architecture. Components are the fundamental building blocks that encapsulate template, styles, and logic into reusable units. A well-designed component tree promotes separation of concerns and makes your application easier to test and maintain.</p>
+
+                            <p>Each component in Angular consists of three main parts:</p>
+
+                            <ul>
+                                <li><strong>Template</strong> - The HTML view that defines what renders on screen</li>
+                                <li><strong>Class</strong> - The TypeScript code that defines behavior and manages data</li>
+                                <li><strong>Styles</strong> - Scoped CSS that applies only to the component's template</li>
+                                <li><strong>Metadata</strong> - Decorator configuration that tells Angular how to process the class</li>
+                            </ul>
+
+                            <p>Here is an example of a basic Angular component:</p>
+
+                            <pre><code>import { Component } from '@angular/core';
+
+@Component({
+  selector: 'app-hello-world',
+  template: `
+    &lt;div class="greeting"&gt;
+      &lt;h2&gt;{{ title }}&lt;/h2&gt;
+      &lt;p&gt;Welcome to {{ appName }}!&lt;/p&gt;
+    &lt;/div&gt;
+  `,
+  styles: [`
+    .greeting { padding: 20px; text-align: center; }
+  `]
+})
+export class HelloWorldComponent {
+  title = 'Hello, Angular!';
+  appName = 'My Application';
+}</code></pre>
+
+                            <h2>Services and Dependency Injection</h2>
+
+                            <p>Angular's dependency injection (DI) system is one of its most powerful features. Services allow you to share data and logic across components without creating tight coupling. By registering services as providers, Angular manages their lifecycle and injects them wherever they are needed.</p>
+
+                            <p>The recommended approach for creating services follows these steps:</p>
+
+                            <ol>
+                                <li>Generate a service using the Angular CLI with <code>ng generate service</code></li>
+                                <li>Define the service logic and any HTTP calls within the service class</li>
+                                <li>Register the service using the <code>@Injectable({ providedIn: 'root' })</code> decorator</li>
+                                <li>Inject the service into components via constructor injection</li>
+                                <li>Use RxJS observables for asynchronous data streams</li>
+                            </ol>
+
+                            <h3>Best Practices for Services</h3>
+
+                            <p>When working with services in Angular, keep these best practices in mind. First, follow the single responsibility principle: each service should handle one specific domain concern. Second, use the <code>providedIn: 'root'</code> pattern for singleton services to enable tree-shaking. Third, leverage RxJS operators like <code>switchMap</code>, <code>catchError</code>, and <code>retry</code> for robust HTTP communication.</p>
+
+                            <h2>Reactive Forms and Validation</h2>
+
+                            <p>Angular provides two approaches to handling forms: template-driven forms and reactive forms. For complex applications, reactive forms offer superior flexibility and testability. They are defined programmatically in the component class, giving you full control over the form's structure and validation logic.</p>
+
+                            <p>Reactive forms use the <code>FormGroup</code> and <code>FormControl</code> classes to model form fields. Validators can be composed together, and custom async validators enable server-side validation checks. The reactive approach also makes it straightforward to dynamically add or remove form fields based on user input.</p>
+
+                            <h2>Performance Optimization</h2>
+
+                            <p>Building performant Angular applications requires attention to several key areas. Change detection, lazy loading, and bundle optimization all play critical roles in delivering a fast user experience.</p>
+
+                            <p>Key performance strategies include:</p>
+
+                            <ul>
+                                <li>Use <code>OnPush</code> change detection strategy for components that rely on immutable data</li>
+                                <li>Implement lazy loading for feature modules to reduce initial bundle size</li>
+                                <li>Leverage the Angular CLI's production build with ahead-of-time (AOT) compilation</li>
+                                <li>Use <code>trackBy</code> functions with <code>*ngFor</code> to minimize DOM updates</li>
+                                <li>Profile your application using Angular DevTools to identify bottlenecks</li>
+                            </ul>
+
+                            <h3>Lazy Loading Modules</h3>
+
+                            <p>Lazy loading is one of the most effective strategies for improving application startup time. By splitting your application into feature modules and loading them on demand, you ensure that users only download the code they actually need. The Angular router makes this seamless with its <code>loadChildren</code> property.</p>
+
+                            <h2>Testing Your Application</h2>
+
+                            <p>Angular was designed with testability as a core principle. The framework includes powerful testing utilities that make it straightforward to write unit tests for components, services, pipes, and directives. The <code>TestBed</code> utility provides a testing module that mimics an Angular module, allowing you to configure dependencies and compile components in isolation.</p>
+
+                            <p>For end-to-end testing, tools like Cypress or Playwright integrate well with Angular applications, enabling you to test complete user workflows across your entire application. Combined with continuous integration pipelines, automated testing ensures your application remains reliable as it grows in complexity.</p>
+
+                            <h2>Conclusion</h2>
+
+                            <p>Angular provides a robust, well-structured framework for building modern web applications at any scale. Its comprehensive tooling, strong typing with TypeScript, and opinionated architecture make it particularly well-suited for enterprise applications where consistency and maintainability are paramount. By following the component architecture patterns, leveraging dependency injection, and applying performance best practices, you can build web applications that are both powerful and maintainable. For more information, visit the <a href="https://angular.io/docs" target="_blank">official Angular documentation</a>.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Previous/Next Navigation -->
+    <div id="blog-post-nav">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8 col-md-offset-2">
+                    <div class="post-nav-links">
+                        <a href="building-android-apps.html" class="post-nav-prev">
+                            <span class="fa fa-arrow-left"></span> Building Android Apps with Kotlin
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <nav id="footer">
+        <div class="container">
+             <div class="pull-left">
+                <p>2012 - 2022 &copy; AwpSpace. All Rights Reserved.</p>
+            </div>
+            <div class="pull-right"> 
+                <a href="#blog-post-header" class="page-scroll">Back to Top <span class="fa fa-angle-up"></span></a>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+    <script type="text/javascript" src="../js/jquery.1.11.1.js"></script>
+    <!-- Include all compiled plugins (below), or include individual files as needed -->
+    <script type="text/javascript" src="../js/bootstrap.js"></script>
+    <script type="text/javascript" src="../js/SmoothScroll.js"></script>
+    <script type="text/javascript" src="../js/jasny-bootstrap.min.js"></script>
+
+  </body>
+</html>

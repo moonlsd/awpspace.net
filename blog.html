@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Basic Page Needs
+    ================================================== -->
+    <meta charset="utf-8">
+    <!--[if IE]><meta http-equiv="x-ua-compatible" content="IE=9" /><![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Blog | AwpSpace - Mobile Design &amp; Development</title>
+    <meta name="description" content="Insights on mobile development, web technologies, and cloud solutions from AwpSpace.">
+    <meta name="keywords" content="awpspace,blog,mobile development,web development,cloud,devops,angular,node,android,ios">
+    <meta name="author" content="Diep @ AwpSpace">
+    
+    <!-- Favicons
+    ================================================== -->
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" sizes="57x57" href="/apple-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="/apple-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="/apple-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="/apple-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="/apple-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="/apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="/apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="/apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192"  href="/android-icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
+    <meta name="theme-color" content="#ffffff">
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" type="text/css"  href="css/bootstrap.css">
+    <link rel="stylesheet" type="text/css" href="font-awesome-4.2.0/css/font-awesome.css">
+    <link rel="stylesheet" type="text/css" href="css/jasny-bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="css/animate.css">
+
+    <!-- Slider
+    ================================================== -->
+    <link href="css/owl.carousel.css" rel="stylesheet" media="screen">
+    <link href="css/owl.theme.css" rel="stylesheet" media="screen">
+
+    <!-- Stylesheet
+    ================================================== -->
+    <link rel="stylesheet" type="text/css"  href="css/style.css">
+    <link rel="stylesheet" type="text/css" href="css/responsive.css">
+
+    <!-- Blog Stylesheet
+    ================================================== -->
+    <link rel="stylesheet" type="text/css" href="css/blog.css">
+
+    <link href='https://fonts.googleapis.com/css?family=Montserrat:400,700' rel='stylesheet' type='text/css'>
+
+    <script type="text/javascript" src="js/modernizr.custom.js"></script>
+
+    <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+    <![endif]-->
+  </head>
+  <body>
+
+    <!-- Off Canvas Navigation
+    ================================================== -->
+    <div class="navmenu navmenu-default navmenu-fixed-left offcanvas"> <!--- Off Canvas Side Menu -->
+        <div class="close" data-toggle="offcanvas" data-target=".navmenu">
+            <span class="fa fa-close"></span>
+        </div>
+        <div class="add-margin"></div>
+        <ul class="nav navmenu-nav"> <!--- Menu -->
+            <li><a href="index.html" class="page-scroll">Home</a></li>
+            <li><a href="index.html#meet-us" class="page-scroll">Overview</a></li>
+            <li><a href="index.html#services" class="page-scroll">Services</a></li>
+            <li><a href="index.html#works" class="page-scroll">Portfolio</a></li>
+            <li><a href="blog.html" class="active">Blog</a></li>
+            <li><a href="index.html#about-us" class="page-scroll">About Us</a></li>
+            <li><a href="policy.html" class="page-scroll">Privacy Policy</a></li>
+            <li><a href="contact.html" class="page-scroll">Contact Us</a></li>
+        </ul><!--- End Menu -->
+    </div> <!--- End Off Canvas Side Menu -->
+
+    <!-- Blog Header Section -->
+    <div id="blog-header">
+        <div class="container text-center">
+            <!-- Navigation -->
+            <nav id="menu" data-toggle="offcanvas" data-target=".navmenu">
+                <span class="fa fa-bars"></span>
+            </nav>
+
+            <div class="section-title">
+                <h2>Blog</h2>
+                <hr>
+            </div>
+            <p>Insights on mobile development, web technologies, and cloud solutions.</p>
+        </div>
+    </div>
+
+    <!-- Category Filter -->
+    <div id="blog-filters">
+        <div class="container text-center">
+            <ul class="blog-category-filter">
+                <li><a href="#" data-category="all" class="active">All</a></li>
+                <li><a href="#" data-category="mobile-development">Mobile Development</a></li>
+                <li><a href="#" data-category="web-development">Web Development</a></li>
+                <li><a href="#" data-category="cloud-devops">Cloud &amp; DevOps</a></li>
+                <li><a href="#" data-category="company-news">Company News</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Post Cards Grid -->
+    <div id="blog-posts">
+        <div class="container">
+            <div class="row">
+
+                <!-- Post Card 1: Web Development -->
+                <div class="col-md-4 col-sm-6 blog-post-card" data-category="web-development">
+                    <div class="post-card">
+                        <div class="post-card-image">
+                            <img src="img/blog/sample-post.svg" class="img-responsive" alt="Building Modern Web Apps with Angular">
+                        </div>
+                        <div class="post-card-content">
+                            <span class="post-category-badge">Web Development</span>
+                            <h4 class="post-title"><a href="blog/sample-post.html">Building Modern Web Apps with Angular</a></h4>
+                            <p class="post-date">Jan 15, 2024</p>
+                            <p class="post-excerpt">Learn how to build scalable, modern web applications using Angular framework with best practices and component architecture.</p>
+                            <a href="blog/sample-post.html" class="read-more">Read More &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Post Card 2: Mobile Development -->
+                <div class="col-md-4 col-sm-6 blog-post-card" data-category="mobile-development">
+                    <div class="post-card">
+                        <div class="post-card-image">
+                            <img src="img/blog/building-android-apps.svg" class="img-responsive" alt="Building Android Apps with Kotlin">
+                        </div>
+                        <div class="post-card-content">
+                            <span class="post-category-badge">Mobile Development</span>
+                            <h4 class="post-title"><a href="blog/building-android-apps.html">Building Android Apps with Kotlin</a></h4>
+                            <p class="post-date">Dec 28, 2023</p>
+                            <p class="post-excerpt">Discover how Kotlin simplifies Android development with null safety, coroutines, and modern language features for robust apps.</p>
+                            <a href="blog/building-android-apps.html" class="read-more">Read More &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Post Card 3: Cloud & DevOps -->
+                <div class="col-md-4 col-sm-6 blog-post-card" data-category="cloud-devops">
+                    <div class="post-card">
+                        <div class="post-card-image">
+                            <img src="img/blog/aws-devops-pipeline.svg" class="img-responsive" alt="AWS CI/CD Pipeline Setup Guide">
+                        </div>
+                        <div class="post-card-content">
+                            <span class="post-category-badge">Cloud &amp; DevOps</span>
+                            <h4 class="post-title"><a href="blog/aws-devops-pipeline.html">AWS CI/CD Pipeline Setup Guide</a></h4>
+                            <p class="post-date">Nov 10, 2023</p>
+                            <p class="post-excerpt">A step-by-step guide to setting up a complete CI/CD pipeline on AWS using CodePipeline, CodeBuild, and CodeDeploy services.</p>
+                            <a href="blog/aws-devops-pipeline.html" class="read-more">Read More &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- No Posts Found Message -->
+            <div class="no-posts-message" style="display: none;">
+                <p>No posts found in this category.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <nav id="footer">
+        <div class="container">
+             <div class="pull-left">
+                <p>2012 - 2022 &copy; AwpSpace. All Rights Reserved.</p>
+            </div>
+            <div class="pull-right"> 
+                <a href="#blog-header" class="page-scroll">Back to Top <span class="fa fa-angle-up"></span></a>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+    <script type="text/javascript" src="js/jquery.1.11.1.js"></script>
+    <!-- Include all compiled plugins (below), or include individual files as needed -->
+    <script type="text/javascript" src="js/bootstrap.js"></script>
+    <script type="text/javascript" src="js/SmoothScroll.js"></script>
+    <script type="text/javascript" src="js/jasny-bootstrap.min.js"></script>
+
+    <!-- Blog JavaScript
+    ================================================== -->
+    <script type="text/javascript" src="js/blog.js"></script>
+
+  </body>
+</html>

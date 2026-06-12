@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Basic Page Needs
+    ================================================== -->
+    <meta charset="utf-8">
+    <!--[if IE]><meta http-equiv="x-ua-compatible" content="IE=9" /><![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AWS CI/CD Pipeline Setup Guide | AwpSpace Blog</title>
+    <meta name="description" content="A step-by-step guide to setting up a complete CI/CD pipeline on AWS using CodePipeline, CodeBuild, and CodeDeploy services.">
+    <meta name="keywords" content="aws,ci/cd,codepipeline,codebuild,codedeploy,devops,cloud,automation,awpspace">
+    <meta name="author" content="Ky Pham">
+
+    <!-- Open Graph Meta Tags
+    ================================================== -->
+    <meta property="og:title" content="AWS CI/CD Pipeline Setup Guide">
+    <meta property="og:description" content="A step-by-step guide to setting up a complete CI/CD pipeline on AWS using CodePipeline, CodeBuild, and CodeDeploy services.">
+    <meta property="og:image" content="https://awpspace.net/img/blog/aws-devops-pipeline.svg">
+    <meta property="og:url" content="https://awpspace.net/blog/aws-devops-pipeline.html">
+
+    <!-- Favicons
+    ================================================== -->
+    <link rel="shortcut icon" href="../favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" sizes="57x57" href="/apple-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="/apple-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="/apple-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="/apple-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="/apple-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="/apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="/apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="/apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192"  href="/android-icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
+    <meta name="theme-color" content="#ffffff">
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" type="text/css"  href="../css/bootstrap.css">
+    <link rel="stylesheet" type="text/css" href="../font-awesome-4.2.0/css/font-awesome.css">
+    <link rel="stylesheet" type="text/css" href="../css/jasny-bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="../css/animate.css">
+
+    <!-- Slider
+    ================================================== -->
+    <link href="../css/owl.carousel.css" rel="stylesheet" media="screen">
+    <link href="../css/owl.theme.css" rel="stylesheet" media="screen">
+
+    <!-- Stylesheet
+    ================================================== -->
+    <link rel="stylesheet" type="text/css"  href="../css/style.css">
+    <link rel="stylesheet" type="text/css" href="../css/responsive.css">
+
+    <!-- Blog Stylesheet
+    ================================================== -->
+    <link rel="stylesheet" type="text/css" href="../css/blog.css">
+
+    <link href='https://fonts.googleapis.com/css?family=Montserrat:400,700' rel='stylesheet' type='text/css'>
+
+    <script type="text/javascript" src="../js/modernizr.custom.js"></script>
+
+    <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+    <![endif]-->
+  </head>
+  <body>
+
+    <!-- Off Canvas Navigation
+    ================================================== -->
+    <div class="navmenu navmenu-default navmenu-fixed-left offcanvas"> <!--- Off Canvas Side Menu -->
+        <div class="close" data-toggle="offcanvas" data-target=".navmenu">
+            <span class="fa fa-close"></span>
+        </div>
+        <div class="add-margin"></div>
+        <ul class="nav navmenu-nav"> <!--- Menu -->
+            <li><a href="../index.html" class="page-scroll">Home</a></li>
+            <li><a href="../index.html#meet-us" class="page-scroll">Overview</a></li>
+            <li><a href="../index.html#services" class="page-scroll">Services</a></li>
+            <li><a href="../index.html#works" class="page-scroll">Portfolio</a></li>
+            <li><a href="../blog.html" class="active">Blog</a></li>
+            <li><a href="../index.html#about-us" class="page-scroll">About Us</a></li>
+            <li><a href="../policy.html" class="page-scroll">Privacy Policy</a></li>
+            <li><a href="../contact.html" class="page-scroll">Contact Us</a></li>
+        </ul><!--- End Menu -->
+    </div> <!--- End Off Canvas Side Menu -->
+
+    <!-- Blog Post Header -->
+    <div id="blog-post-header">
+        <div class="container">
+            <!-- Navigation -->
+            <nav id="menu" data-toggle="offcanvas" data-target=".navmenu">
+                <span class="fa fa-bars"></span>
+            </nav>
+
+            <a href="../blog.html" class="blog-back-link">
+                <span class="fa fa-arrow-left"></span> Back to Blog
+            </a>
+        </div>
+    </div>
+
+    <!-- Blog Post Content -->
+    <div id="blog-post-content">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8 col-md-offset-2">
+                    <article class="blog-article">
+                        <span class="post-category-badge">Cloud & DevOps</span>
+                        <h1 class="blog-post-title">AWS CI/CD Pipeline Setup Guide</h1>
+                        <div class="blog-post-meta">
+                            <span class="post-author"><span class="fa fa-user"></span> Ky Pham</span>
+                            <span class="post-date"><span class="fa fa-calendar"></span> November 10, 2023</span>
+                        </div>
+                        <div class="blog-featured-image">
+                            <img src="../img/blog/aws-devops-pipeline.svg" class="img-responsive" alt="AWS CI/CD Pipeline Setup Guide">
+                        </div>
+                        <div class="blog-post-body">
+                            <p>Continuous Integration and Continuous Deployment (CI/CD) pipelines are essential for modern software teams that want to deliver features quickly and reliably. AWS provides a comprehensive suite of developer tools — CodePipeline, CodeBuild, and CodeDeploy — that work together to automate your entire release process from source code commit to production deployment. In this guide, we walk through setting up a complete CI/CD pipeline on AWS from scratch.</p>
+
+                            <h2>Understanding the AWS Developer Tools</h2>
+
+                            <p>Before diving into the setup, it is important to understand how the three core services work together. Each service handles a specific phase of the delivery pipeline, and they integrate seamlessly with each other as well as with third-party tools like GitHub and Jenkins.</p>
+
+                            <ul>
+                                <li><strong>AWS CodePipeline</strong> - Orchestrates the overall workflow, connecting source, build, test, and deploy stages into a single automated pipeline</li>
+                                <li><strong>AWS CodeBuild</strong> - A fully managed build service that compiles source code, runs tests, and produces deployable artifacts</li>
+                                <li><strong>AWS CodeDeploy</strong> - Automates application deployments to EC2 instances, Lambda functions, or ECS services with rollback capabilities</li>
+                                <li><strong>AWS CodeCommit</strong> - A managed Git repository service (optional; you can use GitHub or Bitbucket as your source)</li>
+                            </ul>
+
+                            <h2>Setting Up CodeBuild</h2>
+
+                            <p>CodeBuild uses a <code>buildspec.yml</code> file in your project root to define the build steps. This file specifies the runtime environment, commands to run during each phase, and which artifacts to produce. The build runs in a containerized environment, so you have full control over the operating system and installed tools.</p>
+
+                            <p>Here is a typical <code>buildspec.yml</code> for a Node.js application:</p>
+
+                            <pre><code>version: 0.2
+
+phases:
+  install:
+    runtime-versions:
+      nodejs: 18
+    commands:
+      - echo "Installing dependencies..."
+      - npm ci
+  pre_build:
+    commands:
+      - echo "Running linting and unit tests..."
+      - npm run lint
+      - npm run test -- --coverage
+  build:
+    commands:
+      - echo "Building production bundle..."
+      - npm run build
+  post_build:
+    commands:
+      - echo "Build completed on $(date)"
+
+artifacts:
+  files:
+    - '**/*'
+  base-directory: dist
+
+cache:
+  paths:
+    - node_modules/**/*</code></pre>
+
+                            <h2>Configuring CodePipeline</h2>
+
+                            <p>CodePipeline connects your source repository to your build and deployment stages. When a developer pushes code to the configured branch, the pipeline automatically triggers and orchestrates the entire release process. Each stage in the pipeline can have one or more actions that run sequentially or in parallel.</p>
+
+                            <p>A standard pipeline configuration includes these stages:</p>
+
+                            <ol>
+                                <li><strong>Source Stage</strong> - Pulls the latest code from your GitHub repository or CodeCommit when changes are detected</li>
+                                <li><strong>Build Stage</strong> - Invokes CodeBuild to compile, test, and package your application</li>
+                                <li><strong>Staging Deploy</strong> - Deploys the build artifacts to a staging environment for integration testing</li>
+                                <li><strong>Manual Approval</strong> - Pauses the pipeline until a team member approves the release (optional but recommended for production)</li>
+                                <li><strong>Production Deploy</strong> - Deploys the approved artifacts to your production environment using CodeDeploy</li>
+                            </ol>
+
+                            <h3>Pipeline as Code with CloudFormation</h3>
+
+                            <p>While you can create pipelines through the AWS Console, defining your pipeline as code with CloudFormation or CDK ensures reproducibility and version control. The <code>AWS::CodePipeline::Pipeline</code> resource type lets you declare all stages, actions, and transitions in a template. This approach enables you to replicate pipelines across multiple environments (dev, staging, production) with consistent configurations.</p>
+
+                            <h2>Deployment Strategies with CodeDeploy</h2>
+
+                            <p>CodeDeploy supports multiple deployment strategies that let you balance speed against risk. Choosing the right strategy depends on your application's tolerance for downtime and the criticality of the deployment.</p>
+
+                            <ul>
+                                <li><strong>In-Place Deployment</strong> - Updates instances one at a time or in batches; suitable for non-critical applications</li>
+                                <li><strong>Blue/Green Deployment</strong> - Launches a parallel set of instances with the new version, then switches traffic; enables instant rollback</li>
+                                <li><strong>Canary Deployment</strong> - Routes a small percentage of traffic to the new version first, then gradually shifts all traffic if no errors are detected</li>
+                                <li><strong>Linear Deployment</strong> - Shifts traffic in equal increments at regular intervals (e.g., 10% every 5 minutes)</li>
+                            </ul>
+
+                            <p>For production workloads, blue/green deployments are recommended because they provide zero-downtime releases and allow you to route traffic back to the original environment immediately if issues are detected. The <code>appspec.yml</code> file in your project defines the deployment lifecycle hooks that CodeDeploy executes on each instance.</p>
+
+                            <h2>Monitoring and Rollback</h2>
+
+                            <p>A robust CI/CD pipeline includes monitoring and automatic rollback capabilities. CloudWatch alarms can be configured to trigger automatic rollbacks when error rates or latency exceed defined thresholds. CodeDeploy also tracks deployment health and will automatically stop and roll back a deployment if too many instances fail their health checks.</p>
+
+                            <p>Key monitoring practices for your pipeline include:</p>
+
+                            <ul>
+                                <li>Set up CloudWatch alarms for HTTP 5xx error rates and response latency</li>
+                                <li>Configure SNS notifications for pipeline stage failures and manual approval requests</li>
+                                <li>Use CodeBuild reports to track test pass rates and code coverage trends over time</li>
+                                <li>Enable CloudTrail logging for audit trails of all pipeline executions and approvals</li>
+                                <li>Create a dashboard that visualizes deployment frequency, lead time, and failure rates</li>
+                            </ul>
+
+                            <h3>Cost Optimization</h3>
+
+                            <p>AWS CI/CD services follow a pay-per-use model. CodePipeline charges per active pipeline per month, CodeBuild charges per build minute, and CodeDeploy is free for EC2 deployments. To optimize costs, consider using smaller build instance types for simple projects, caching dependencies between builds using the <code>cache</code> section in your buildspec, and consolidating infrequently used pipelines.</p>
+
+                            <h2>Conclusion</h2>
+
+                            <p>Setting up a CI/CD pipeline on AWS provides your team with automated, reliable, and repeatable deployments that reduce human error and accelerate delivery. By combining CodePipeline for orchestration, CodeBuild for compilation and testing, and CodeDeploy for safe deployments, you create a robust delivery system that scales with your team. Start with a simple pipeline and iteratively add stages, approvals, and monitoring as your confidence grows. For more details, refer to the <a href="https://docs.aws.amazon.com/codepipeline/latest/userguide/welcome.html" target="_blank">AWS CodePipeline documentation</a>.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Previous/Next Navigation -->
+    <div id="blog-post-nav">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8 col-md-offset-2">
+                    <div class="post-nav-links">
+                        <a href="building-android-apps.html" class="post-nav-next">
+                            Building Android Apps with Kotlin <span class="fa fa-arrow-right"></span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <nav id="footer">
+        <div class="container">
+             <div class="pull-left">
+                <p>2012 - 2022 &copy; AwpSpace. All Rights Reserved.</p>
+            </div>
+            <div class="pull-right"> 
+                <a href="#blog-post-header" class="page-scroll">Back to Top <span class="fa fa-angle-up"></span></a>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+    <script type="text/javascript" src="../js/jquery.1.11.1.js"></script>
+    <!-- Include all compiled plugins (below), or include individual files as needed -->
+    <script type="text/javascript" src="../js/bootstrap.js"></script>
+    <script type="text/javascript" src="../js/SmoothScroll.js"></script>
+    <script type="text/javascript" src="../js/jasny-bootstrap.min.js"></script>
+
+  </body>
+</html>
